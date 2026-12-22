@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "typescript": "^5",
-    "vite": "5.4.21"
+    "vite": "6.4.6"
   },
   "scripts": {
     "start": "vite",
